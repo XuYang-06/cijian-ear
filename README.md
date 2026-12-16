@@ -6,6 +6,8 @@
 
 [![此间的海边风铃，点图直接玩](https://cijian.alkalicatfish6.chatgpt.site/postcard.jpg)](https://cijian.alkalicatfish6.chatgpt.site/?via=github#mcka20ml)
 
+[看 15 秒有声挑战](https://cijian.alkalicatfish6.chatgpt.site/bells.mp4)　·　[下载离线单文件](https://github.com/XuYang-06/cijian-ear/releases/latest/download/cijian-ear.html)
+
 ## 你来出下一题
 
 1. 点「连听两遍」，听完 A 和 B，点第几只铃变了。电脑可以直接按 1 到 8。也可以分开听、慢放、看提示。
